@@ -158,4 +158,4 @@ Thank you for checking out my project!
 
 Made with ❤️ by MortaLX009
 
-[GitHub Profile] (https://github.com/MortaLX009) | [Repository](https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4) | [Releases] (https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4/releases)
+[GitHub Profile](https://github.com/MortaLX009) | [Repository](https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4) | [Releases](https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4/releases)
