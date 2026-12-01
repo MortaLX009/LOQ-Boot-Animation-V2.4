@@ -32,7 +32,7 @@ The project includes an installer, a dedicated Configurer, a built-in Checker, a
 
 📥 Installation
 
-1. Visit the "Releases" (https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4/releases) section.
+1. Visit the [Releases](https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4/releases) section.
 2. Download the latest release ZIP.
 3. Extract the downloaded archive.
 4. Open the extracted folder.
