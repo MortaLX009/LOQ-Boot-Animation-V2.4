@@ -40,7 +40,7 @@ If u have any issues like the directory not available or you want to just simply
 
 2.instead of going into Setup.bat open it with notepad and dig via the code at the top area and find the Zip password.
 
-3.With the password, use 7zip to unpack and extract the Zip inside and place it to a folder of your choice.
+3.With the password, use 7zip to unpack and extract the Actual password protected Zip inside of the root folder beside setup.bat and place it to a folder of your choice.
 
 4.Open your Registry Editor and nagivate to HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
 
