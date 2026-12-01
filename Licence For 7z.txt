@@ -1,0 +1,42 @@
+Third-Party Software Licence Notice
+
+7-Zip — 7za.exe
+
+Software: 7-Zip Command-Line Utility ("7za.exe")
+Original author: Igor Pavlov
+Copyright: © Igor Pavlov
+Official website: https://www.7-zip.org/
+Licence: GNU Lesser General Public License (LGPL)
+
+Usage in LOQ Boot Animation
+
+LOQ Boot Animation includes the "7za.exe" executable from the 7-Zip project.
+
+This executable is used as a third-party utility to extract the installation archive during setup.
+
+7-Zip is not developed, owned, or maintained by the LOQ Boot Animation project.
+
+Copyright and Licence
+
+7-Zip is free and open-source software. The applicable licence terms permit redistribution subject to their conditions.
+
+The 7-Zip project identifies the GNU Lesser General Public License (LGPL) as the principal licence for 7za.exe, with additional licence notices applicable to certain components and versions.
+
+The original copyright and licence notices remain with the 7-Zip software.
+
+Source Code and Licence Information
+
+Official 7-Zip website:
+https://www.7-zip.org/
+
+Official 7-Zip source repository:
+https://github.com/ip7z/7zip
+
+Official licence information:
+https://github.com/ip7z/7zip/blob/main/DOC/License.txt
+
+Disclaimer
+
+7-Zip is a third-party component. Its inclusion in LOQ Boot Animation does not imply endorsement, sponsorship, or affiliation between the 7-Zip project and the LOQ Boot Animation project.
+
+All rights to 7-Zip remain with their respective copyright holders.
