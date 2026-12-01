@@ -1,112 +1,161 @@
-LOQ Boot Animation V2.4
+🚀 LOQ Boot Animation V2.4
 
-Bring the Lenovo LOQ-style boot animation to your Windows PC, with an added sound effect!
+Bring the Lenovo LOQ-inspired boot animation experience to your Windows PC!
 
-We have all been fascinated by the sleek boot animation featured on Lenovo LOQ gaming PCs. This project aims to bring a similar experience to your Windows computer.
+Ever liked the startup animation featured on Lenovo LOQ gaming laptops? This project brings a similar experience to your Windows computer, complete with an accompanying sound effect.
 
-With this project, you can install the animation using a simple setup script and control it through a dedicated Configurer.
+The project includes an installer, a dedicated Configurer, a built-in Checker, and an Uninstaller to make managing the animation easier.
+
+«This is an independent community project and is not affiliated with or endorsed by Lenovo.»
+
+---
 
 ✨ Features
 
-- LOQ-style boot animation: Enjoy a gaming-inspired startup experience.
-- Added sound: The animation comes with an accompanying sound effect.
-- Easy installation: A batch-file installer handles the installation.
-- Dedicated Configurer: Enable or disable the animation whenever you want.
-- Built-in Checker: Check installation files and the current animation status.
-- Uninstaller: Remove the installation and its associated configuration.
+- 🎬 LOQ-inspired animation – Give your Windows startup a gaming-inspired look.
+- 🔊 Sound effect – Enjoy the accompanying startup audio.
+- ⚙️ Dedicated Configurer – Enable or disable the animation whenever you want.
+- 🔍 Built-in Checker – Check installation files and configuration status.
+- 🗑️ Integrated Uninstaller – Remove the installation through the Configurer.
+- 📦 Simple Setup – Install using the provided batch-file installer.
+
+---
 
 💻 Requirements
 
 - Windows 10 or later.
-- Administrator permission for installation.
+- Administrator privileges for installation.
 - The downloaded release package.
+- Sufficient disk space for the animation files.
 
-📦 Installation
+---
+
+📥 Installation
 
 1. Visit the "Releases" (https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4/releases) section.
 2. Download the latest release ZIP.
-3. Extract the downloaded ZIP.
-4. Run "Setup.bat".
-5. Allow administrator permission when prompted.
-6. Follow the setup instructions.
+3. Extract the downloaded archive.
+4. Open the extracted folder.
+5. Run "Setup.bat".
+6. Allow administrator permission when prompted.
+7. Follow the instructions displayed by the installer.
 
-After installation, a desktop shortcut named Configure LOQ will be created.
+After successful installation:
 
-(Manual Installation /Risky, not for normal users/)
+- Required files will be installed in "C:\BootVideo".
+- A desktop shortcut named "Configure LOQ" will be created.
+- The animation will remain disabled until you enable it manually.
 
-If u have any issues like the directory not available or you want to just simply install it in other directory(this feature is coming in the next version, V3.0) so you must follow these steps:-
+Note: V2.4 currently uses a fixed installation directory ("C:\BootVideo"). Custom installation locations are not supported in this version.
 
-1 Download the Zip from the Releases
+---
 
-2.instead of going into Setup.bat open it with notepad and dig via the code at the top area and find the Zip password.
+⚙️ Configurer
 
-3.With the password, use 7zip to unpack and extract the Actual password protected Zip inside of the root folder beside setup.bat and place it to a folder of your choice.
+After automatic installation, open the "Configure LOQ" desktop shortcut.
 
-4.Open your Registry Editor and nagivate to HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
-
-5.Add a String named exactly, "Shell" , and then inside turn the value to 1 and add the path to the silentboot.vbs script within double quotes. and save.
-
-And on the next login you will get your LOQ animation setup.
-NOTE-This step doesn't produce a Configure LOQ.bat therefore you must do the uninstall and check by yourself.
-
-
-⚙️ Enabling the Animation
-
-The animation is NOT enabled automatically during installation.
-
-To enable it:
-
-1. Open the "Configure LOQ" shortcut on your desktop.
-2. Select the Enable option.
-3. The animation will be configured for your next sign-in.
-
-You can use the same Configurer to disable the animation whenever you want.
-
-🛠️ Configurer Options
-
-The Configurer provides the following options:
+The Configurer provides four options:
 
 Option| Description
-Enable / Disable| Control the LOQ boot animation
-Checker| Check installation files and status
+Enable / Disable| Control the LOQ animation
+Checker| Verify installation files and configuration status
 Uninstaller| Remove the complete installation
 Exit| Close the Configurer
 
+Enabling the Animation
+
+1. Open "Configure LOQ".
+2. Select the Enable option.
+3. The animation will be configured for your next sign-in.
+
+Disabling the Animation
+
+1. Open "Configure LOQ".
+2. Select the Disable option.
+3. The animation will be disabled for subsequent sign-ins.
+
+---
+
+🔍 Installation Checker
+
+The built-in Checker helps you verify:
+
+- Installation directory availability.
+- Required animation files.
+- Configurer availability.
+- Desktop shortcut availability.
+- Current animation configuration status.
+
+If a required file is missing, the Checker will report it.
+
+---
+
 🗑️ Uninstallation
 
-1. Open the Configure LOQ desktop shortcut.
-2. Select the Uninstaller option.
-3. Confirm the uninstall operation.
-4. The Configurer will close and the cleanup process will remove the installation files and shortcut.
+To uninstall the animation:
 
-⚠️ Important Notes
+1. Open the "Configure LOQ" desktop shortcut.
+2. Select Uninstaller.
+3. Confirm the operation.
+4. Allow the cleanup process to finish.
 
-- The animation is not enabled automatically by Setup.
-- Use the Configurer to enable or disable it.
-- Do not manually delete installation files while the animation is enabled.
-- This project is intended for Windows 10 and later.
-- This is an independent community project and is not an official Lenovo product.
+The uninstaller handles the matching LOQ Shell configuration, desktop shortcut, and installation directory.
 
-🐛 Feedback and Contributions
+---
 
-This is my first public GitHub repository!
+🚀 Coming in V3.0
 
-I'm still learning, and I happily welcome suggestions, bug reports, improvements and contributions.
+Multi-Directory Installation Support
 
-If you encounter an issue or have an idea, feel free to open an issue in this repository.
+Don't want to install the animation in the default directory?
 
-You can also reach me through email:
+No worries!
 
-mortalx009x@proton.me
+V3.0 is planned to introduce multi-directory installation support, allowing users to select their preferred installation location directly through the installer.
+
+This will remove the current fixed-directory limitation and make installation more flexible.
+
+Stay tuned for future updates!
+
+---
+
+🐛 Troubleshooting and Feedback
+
+Encountered a problem? Have an idea for a new feature? Found a bug?
+
+I'd genuinely love to hear from you!
+
+You can:
+
+- Open an issue in this GitHub repository.
+- Suggest improvements or new features.
+- Report bugs or compatibility problems.
+- Contact me through email.
+
+Feedback email: "mortalx009x@proton.me"
+
+Please include relevant details about your Windows version and the issue you encountered.
+
+---
 
 📜 License
 
 This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
 
-See the "LICENSE" (LICENSE) file for details.
+See the "LICENSE" (LICENSE) file for the complete license terms.
 
 ---
 
-Made by MortaLX009
+❤️ A Note from the Developer
 
-Thanks for checking out my project. Hope you enjoy it!
+This is my first public GitHub project!
+
+I'm still learning and improving, so suggestions, feedback, bug reports, and contributions are always welcome.
+
+The goal is simple: make this customization accessible and easy to use for people who want it.
+
+Thank you for checking out my project!
+
+Made with ❤️ by MortaLX009
+
+[GitHub Profile] (https://github.com/MortaLX009) | [Repository](https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4) | [Releases] (https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4/releases)
