@@ -37,13 +37,19 @@ After installation, a desktop shortcut named Configure LOQ will be created.
 If u have any issues like the directory not available or you want to just simply install it in other directory(this feature is coming in the next version, V3.0) so you must follow these steps:-
 
 1 Download the Zip from the Releases
+
 2.instead of going into Setup.bat open it with notepad and dig via the code at the top area and find the Zip password.
+
 3.With the password, use 7zip to unpack and extract the Zip inside and place it to a folder of your choice.
+
 4.Open your Registry Editor and nagivate to HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+
 5.Add a String named exactly, "Shell" , and then inside turn the value to 1 and add the path to the silentboot.vbs script within double quotes. and save.
 
 And on the next login you will get your LOQ animation setup.
-NOTE-This step doesn't produce a Configure LOQ.bat therefore you must do the uninstall and check by yourself
+NOTE-This step doesn't produce a Configure LOQ.bat therefore you must do the uninstall and check by yourself.
+
+
 ⚙️ Enabling the Animation
 
 The animation is NOT enabled automatically during installation.
