@@ -146,7 +146,7 @@ See the "LICENSE" (LICENSE) file for the complete license terms.
 
 ---
 
-❤️ A Note from the Developer
+ A Note from the Developer
 
 This is my first public GitHub project!
 
@@ -156,6 +156,6 @@ The goal is simple: make this customization accessible and easy to use for peopl
 
 Thank you for checking out my project!
 
-Made with ❤️ by MortaLX009
+Made with by MortaLX009
 
 [GitHub Profile](https://github.com/MortaLX009) | [Repository](https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4) | [Releases](https://github.com/MortaLX009/LOQ-Boot-Animation-V2.4/releases)
