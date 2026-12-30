@@ -104,6 +104,7 @@ The uninstaller handles the matching LOQ Shell configuration, desktop shortcut, 
 ---
 
 🚀 Coming in V3.0
+Scheduled for February 2027.
 
 Multi-Directory Installation Support
 
